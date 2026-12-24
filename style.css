@@ -135,6 +135,7 @@ nav span {
   gap: 2rem;
   align-self: flex-start;
   flex-wrap: wrap;
+  justify-content: start;
 }
 
 .hero-visual {
