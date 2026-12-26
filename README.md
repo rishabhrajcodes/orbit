@@ -1,6 +1,6 @@
 # Orbit
 
-A dark, space-inspired landing page concept for a developer platform, built with plain HTML and CSS.
+A responsive, dark, space-inspired landing page for a developer platform, built with plain HTML, CSS, and JavaScript.
 
 ![Orbit landing page demo](docs/demo.gif)
 
@@ -16,18 +16,22 @@ This is a UI showcase: navigation, search, and buttons are visual elements and a
 
 ## Features
 
-- Responsive navigation and hero section
+- Responsive desktop, tablet, and mobile layouts
+- Animated hero headline with typed text
+- Interactive Earth artwork with pointer-based movement
 - Space-themed hero artwork
 - Feature grid for platform highlights
 - Closing call-to-action section
 - Layouts built with CSS Flexbox and Grid
+- Reduced-motion support for accessible animation behavior
 
 ## Built with
 
 - HTML5
 - CSS3
+- JavaScript
 
-No frameworks, JavaScript, or package installation are required.
+No frameworks or package installation are required.
 
 ## Getting Started
 
@@ -57,6 +61,7 @@ orbit/
 ├── docs/         # Demo GIF
 ├── index.html    # Page markup
 ├── style.css     # Layout and styling
+├── app.js        # Typed text and hero interactions
 └── README.md
 ```
 
