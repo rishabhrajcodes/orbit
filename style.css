@@ -118,7 +118,7 @@ nav span {
 }
 
 .hero-content h1 {
-  font-size: clamp(64px, 7vw, 108px);
+  font-size: clamp(3.5rem, 6.5vw, 6.75rem);
   font-weight: 750;
   letter-spacing: -0.07em;
   line-height: 0.88;
@@ -126,7 +126,7 @@ nav span {
 
 .hero-content p {
   color: var(--orbit-muted);
-  font-size: clamp(18px, 1.4vw, 22px);
+  font-size: clamp(1rem, 1.35vw, 1.375rem);
   line-height: 1.45;
 }
 
@@ -171,7 +171,8 @@ nav span {
 .features-div h1 {
   margin: auto;
   line-height: 1;
-  font-size: 3rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  text-align: center;
 }
 
 .features {
@@ -202,11 +203,14 @@ nav span {
 
 .try h1 {
   font-weight: 800;
-  font-size: clamp(2rem, 4rem, 6rem);
+  font-size: clamp(2rem, 4vw, 3.75rem);
+  text-align: center;
 }
 
 .try p {
   color: var(--orbit-muted);
+  font-size: clamp(0.95rem, 1.3vw, 1.125rem);
+  text-align: center;
 }
 
 .try-btns {
@@ -217,32 +221,53 @@ nav span {
   align-items: center;
 }
 
-@media (max-width: 1300px) {
+@media (max-width: 1200px) {
   .features {
     grid-template-columns: repeat(2, 1fr);
-    gap: 1rem;
-  }
-
-  .feature img {
-    height: 5rem;
-    width: 5rem;
+    gap: 4rem;
   }
 
   .hero-buttons button {
-    width: 12rem;
+    min-width: 11.5rem;
   }
 }
+
 @media (max-width: 840px) {
-  .nav-item {
+  nav {
+    margin: 1.25rem;
+    padding: 0 2%;
+  }
+
+  .nav-item,
+  .navright .login,
+  .navright .signup {
     display: none;
   }
+
+  .hero {
+    min-height: 75vh;
+  }
+
+  .hero-content {
+    width: 58%;
+  }
+
+  .hero-buttons {
+    gap: 1rem;
+  }
 }
+
 @media (max-width: 768px) {
+  body {
+    gap: 2.5rem;
+  }
+
   nav {
     width: auto;
     margin: 1rem;
     padding: 0;
     gap: 1rem;
+    height: 70px;
   }
 
   .navleft,
@@ -250,82 +275,133 @@ nav span {
     gap: 1rem;
   }
 
-  .navleft > span,
-  .navright .login,
-  .navright .signup {
-    display: none;
-  }
-
   .hero {
-    min-height: 80vh;
+    min-height: 620px;
     margin-left: 0;
   }
 
   .hero-content {
-    width: 60%;
-    padding-left: 5%;
+    width: 65%;
+    padding-left: 6%;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(3rem, 10vw, 4.5rem);
+  }
+
+  .hero-visual img {
+    width: min(72vw, 560px);
   }
 
   .features {
     grid-template-columns: repeat(2, 1fr);
-    gap: 2rem;
-  }
-
-  .try h1 {
-    font-size: 2rem;
   }
 }
 
-@media (max-width: 480px) {
-  .navleft > span,
-  .navright .login,
-  .navright .signup,
-  .navright img {
-    display: none;
+@media (max-width: 600px) {
+  .hero {
+    flex-direction: column;
+    min-height: auto;
   }
 
-  .features-div h1 {
-    font-size: 2rem;
+  .hero-content {
+    width: 100%;
+    min-height: 420px;
+    padding: 4rem 1.5rem 2rem;
   }
 
-  .feature h2 {
-    font-size: 1rem;
+  .hero-content h1 {
+    font-size: clamp(3rem, 15vw, 4rem);
   }
 
-  .hero h1 {
-    font-size: 3rem;
+  .hero-content p {
+    max-width: 32rem;
   }
 
-  .hero p {
-    font-size: 0.8rem;
+  .hero-visual {
+    right: -22%;
+    bottom: -5%;
   }
 
-  .features-div h1,
-  .try h1 {
-    font-size: 2rem;
+  .hero-visual img {
+    width: 130%;
   }
 
   .features {
     grid-template-columns: 1fr;
-    gap: 2rem;
+    gap: 3rem;
   }
 
   .feature {
     align-items: center;
+    text-align: center;
   }
 }
 
-@media (max-width: 375px) {
+@media (max-width: 480px) {
+  nav {
+    height: 60px;
+  }
+
+  .logo img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .navright {
+    display: none;
+  }
+
+  .hero-content {
+    min-height: 390px;
+    gap: 1.5rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2.75rem;
+  }
+
+  .hero-content p {
+    font-size: 0.95rem;
+  }
+
+  .hero-buttons {
+    width: 100%;
+  }
+
+  .hero-buttons button {
+    min-width: 10.5rem;
+  }
+
+  .features-div h1,
   .try h1 {
-    font-size: 1.5rem;
+    font-size: 1.75rem;
   }
-  .try p {
-    font-size: 0.5rem;
+
+  .feature h2 {
+    font-size: 1.125rem;
+  }
+
+  .feature p {
+    font-size: 0.95rem;
   }
 }
 
-@media (max-width: 320px) {
-  .features-div h1 {
+@media (max-width: 360px) {
+  .hero-content {
+    padding-inline: 1rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2.35rem;
+  }
+
+  .hero-buttons button {
+    width: 100%;
+  }
+
+  .features-div h1,
+  .try h1 {
     font-size: 1.5rem;
   }
 }
