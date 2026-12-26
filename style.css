@@ -9,7 +9,7 @@ body {
   color: var(--orbit-text);
   display: flex;
   flex-direction: column;
-  gap: 0;
+  gap: 3rem;
   overflow-x: hidden;
 }
 
