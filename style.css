@@ -11,19 +11,18 @@ body {
   flex-direction: column;
   gap: 0;
   overflow-x: hidden;
-  
 }
 
-html, body {
-  scrollbar-width: none;      /* Firefox & modern browsers */
-  -ms-overflow-style: none;   /* IE and older Edge */
+html,
+body {
+  scrollbar-width: none; /* Firefox & modern browsers */
+  -ms-overflow-style: none; /* IE and older Edge */
 }
 
 html::-webkit-scrollbar,
 body::-webkit-scrollbar {
-  display: none;              /* Chrome, Safari, and Opera */
+  display: none; /* Chrome, Safari, and Opera */
 }
-
 
 :root {
   --orbit-bg: #050607;
@@ -138,10 +137,19 @@ nav span {
   justify-content: start;
 }
 
+#typed {
+  display: inline-block;
+  min-width: 5ch;
+  min-height: 1em;
+  vertical-align: top;
+}
+
 .hero-visual {
   position: relative;
   right: -6%;
   bottom: -24%;
+  pointer-events: none;
+  transition: transform 0.5s ease-out;
 }
 
 .hero-visual img {
@@ -201,7 +209,6 @@ nav span {
   color: var(--orbit-muted);
 }
 
-
 .try-btns {
   display: flex;
   flex-wrap: wrap;
@@ -248,7 +255,7 @@ nav span {
   .navright .signup {
     display: none;
   }
-  
+
   .hero {
     min-height: 80vh;
     margin-left: 0;
@@ -272,7 +279,8 @@ nav span {
 @media (max-width: 480px) {
   .navleft > span,
   .navright .login,
-  .navright .signup , .navright img{
+  .navright .signup,
+  .navright img {
     display: none;
   }
 
@@ -287,7 +295,7 @@ nav span {
   .hero h1 {
     font-size: 3rem;
   }
-  
+
   .hero p {
     font-size: 0.8rem;
   }
@@ -308,10 +316,10 @@ nav span {
 }
 
 @media (max-width: 375px) {
-  .try h1{
+  .try h1 {
     font-size: 1.5rem;
   }
-  .try  p {
+  .try p {
     font-size: 0.5rem;
   }
 }
