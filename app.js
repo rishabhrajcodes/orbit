@@ -36,5 +36,5 @@ if (typed && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
     }
   }
 
-  setTimeout(typeWord, 400);
+  setTimeout(typeWord, 1000);
 }
